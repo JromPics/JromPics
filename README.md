@@ -6,7 +6,7 @@ I'm Jerome, a Business Informatics student at HTW Berlin with a background in vi
 
 My interests span UX research and design, frontend development and generative AI. I'm currently working on my bachelor's thesis and expect to graduate in April 2027.
 
-**Based in Berlin · Moving to Hamburg · Open to long-term opportunities**
+**Based in Berlin ·  Moving to Hamburg is planed · Open to long-term opportunities**
 
 ## Selected projects
 
