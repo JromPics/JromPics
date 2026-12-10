@@ -1,31 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">Jerome Pincus — Design. Development. Human Experience.</title>
-  <desc id="desc">A dark navy portfolio banner with an illustrated railway route from Berlin to Hamburg.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#101722"/><stop offset="1" stop-color="#23354b"/>
-    </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#91afce" stroke-opacity=".08"/></pattern>
-    <pattern id="sleepers" width="23" height="18" patternUnits="userSpaceOnUse"><path d="M11 1V17" stroke="#728ba9" stroke-width="2" opacity=".55"/></pattern>
-  </defs>
-  <rect x="1" y="1" width="1198" height="358" rx="17" fill="url(#bg)" stroke="#546b87" stroke-width="2"/>
-  <rect x="2" y="2" width="1196" height="356" rx="16" fill="url(#grid)"/>
-  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="17" letter-spacing="3" fill="#b4c6dc">
-    <text x="52" y="53">JROMPICS / PERSONAL PORTFOLIO</text>
-    <text x="1148" y="53" text-anchor="end">BER / HH</text>
-  </g>
-  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
-    <text x="49" y="146" font-size="75" font-weight="750" fill="#edf3fa">Jerome Pincus<tspan fill="#9fc4ff">.</tspan></text>
-    <text x="52" y="199" font-size="30" font-weight="500" fill="#b7d1f6">Design. Development. Human Experience.</text>
-  </g>
-  <g transform="translate(1004 90)">
-    <rect width="136" height="136" rx="25" fill="#284c80" stroke="#90b7ef" stroke-width="1.5"/>
-    <path d="M26 78Q26 100 44 100Q62 100 62 78V36 M45 36H62 M80 100V36H95Q113 36 113 55Q113 74 95 74H80" stroke="#f1f5fb" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-    <circle cx="111" cy="101" r="6" fill="#b9d8fa"/>
-  </g>
-  <rect x="60" y="260" width="1080" height="18" fill="url(#sleepers)"/>
-  <path d="M60 264H1140 M60 274H1140" fill="none" stroke="#7894b5" stroke-width="2"/>
-  <path d="M60 269H1140" stroke="#9fc4ff" stroke-width="2" stroke-dasharray="5 8"/>
-  <g fill="#172536" stroke="#a8cbff" stroke-width="3"><circle cx="60" cy="269" r="9"/><circle cx="1140" cy="269" r="9"/></g>
-  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="17" letter-spacing="2" fill="#d4e4f8"><text x="52" y="314">01 / BERLIN</text><text x="600" y="314" text-anchor="middle" fill="#b4c6dc">NEXT STOP</text><text x="1148" y="314" text-anchor="end">05 / HAMBURG</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title desc">
+<title id="title">Jerome Pincus | JromPics</title><desc id="desc">Personal developer profile with blue JP monogram.</desc>
+<defs><linearGradient id="background" x2="1" y2="1"><stop stop-color="#101824"/><stop offset="1" stop-color="#1b2b40"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="238" rx="18" fill="url(#background)" stroke="#35485f" stroke-width="2"/>
+<g transform="translate(48 48) scale(1.44)">
+<defs>
+  <linearGradient id="banner-jp-base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1166d5"/><stop offset=".48" stop-color="#112c50"/><stop offset="1" stop-color="#0c1425"/></linearGradient>
+  <linearGradient id="banner-jp-wave" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1166d5"/><stop offset="1" stop-color="#087bfa"/></linearGradient>
+  <linearGradient id="banner-jp-rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#35d8ff"/><stop offset=".55" stop-color="#1166d5"/><stop offset="1" stop-color="#35d8ff"/></linearGradient>
+  <linearGradient id="banner-jp-letter" x1="0" y1="0" x2=".35" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#dceafa"/></linearGradient>
+  <clipPath id="banner-jp-clip"><rect x="1" y="1" width="98" height="98" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#banner-jp-clip)">
+  <rect x="1" y="1" width="98" height="98" rx="20" fill="url(#banner-jp-base)"/>
+  <path d="M33 100 C58 94 77 65 100 59 V100Z" fill="url(#banner-jp-wave)"/>
+  <!-- Gemeinsamer Kopf von J und P; die separate P-Senkrechte endet in einer geometrischen Spitze. -->
+  <path d="M35 25 H69 C79 25 86 31 86 41 C86 50 79 56 70 56 H68 V71 L59 79 V48 H69 C74 48 77 45 77 41 C77 37 74 34 69 34 H55 V57 C55 70 47 78 35 78 C23 78 17 70 17 56 H26 C26 64 29 69 36 69 C43 69 46 64 46 57 V34 H33Z" fill="url(#banner-jp-letter)"/>
+  <path d="M59 66 L68 72 L59 79Z" fill="#35d8ff" opacity=".55"/>
+</g>
+<rect x="1" y="1" width="98" height="98" rx="20" fill="none" stroke="url(#banner-jp-rim)" stroke-width="1.3"/>
+</g>
+<path d="M234 48V192" stroke="#35485f" stroke-width="2"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="272" y="70" font-family="monospace" font-size="17" letter-spacing="3" fill="#a9c6e7">JROMPICS / PERSONAL PROFILE</text>
+<text x="268" y="134" font-size="62" font-weight="700" fill="#f0f5fc">Jerome Pincus<tspan fill="#9fc4ff">.</tspan></text>
+<text x="272" y="181" font-size="25" fill="#b9d1ef">UX &amp; Design / Software Development / AI</text>
+</g><path d="M1040 192H1150" stroke="#7faef4" stroke-width="3" stroke-linecap="round"/>
 </svg>

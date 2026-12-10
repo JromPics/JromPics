@@ -1,21 +1,21 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Jerome Pincus — Design. Development. Human Experience. Berlin to Hamburg." width="100%" />
-</p>
+<img src="assets/banner.svg" alt="Jerome Pincus — UX and design, software development and AI" width="100%" />
 
-# Hi, I'm Jerome.
+## About me
 
-I'm a Business Informatics student with a background in visual marketing and information design. I enjoy connecting human needs, design and technology to build digital products that are useful, understandable and intuitive.
+I'm Jerome, a Business Informatics student at HTW Berlin with a background in visual marketing and information design. I enjoy turning complex requirements into clear, useful digital experiences.
 
-**Berlin → Hamburg** · B.Sc. expected April 2027
+My interests span UX research and design, frontend development and generative AI. I'm currently working on my bachelor's thesis and expect to graduate in April 2027.
 
-[Explore my interactive portfolio ↗](https://about.jrompics.de)
+**Based in Berlin · Moving to Hamburg · Open to long-term opportunities**
 
-## Areas of interest
+## Selected projects
 
-- **UX & design:** user-centred design, information design and accessible interfaces
-- **Software development:** frontend development and digital products
-- **Generative AI:** AI-assisted development and automation
-- **Business informatics:** requirements, processes and the connection between people and technology
+| Project | Focus | Status |
+| :--- | :--- | :--- |
+| **[Next Stop: Hamburg](https://sf.hamburg.jrompics.de/)** | Interactive application website for Star Finanz · Vue.js, 3D storytelling and multilingual UI | Job application project |
+| **Guesthouse website** | Website redesign and structured booking enquiry process · Vue.js | In development |
+| **Bachelor's thesis** | Generative AI in web development and AI-assisted development workflows | In progress |
+| **JROM Command Center** | Personal PowerShell workspace and workflow automation | Personal project |
 
 ## Technologies & tools
 
@@ -24,16 +24,9 @@ I'm a Business Informatics student with a background in visual marketing and inf
 | Figma · Adobe XD | Vue.js · JavaScript | Python · SQL |
 | Wireframes · Responsive design | HTML · CSS · Java · Git | PowerShell · Generative AI |
 
-## Selected work
+## Currently exploring
 
-**Next Stop: Hamburg** — An interactive 3D application portfolio combining web development, visual storytelling and user experience. [Visit the portfolio ↗](https://about.jrompics.de)
+- UX research, usability and accessible digital interfaces
+- AI-assisted software development and coding agents
+- User-centred digital product development
 
-**Bachelor's thesis (in progress)** — Exploring generative AI in web development through a practical website development project.
-
-## What's next?
-
-I'm looking for a long-term opportunity in Hamburg, with a particular interest in UX and digital product development, while staying open to software development and emerging technologies.
-
----
-
-[Portfolio](https://about.jrompics.de) · [GitHub](https://github.com/JromPics)
