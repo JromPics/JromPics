@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Jerome Pincus — UX and design, software development and AI" width="100%" />
+<img src="assets/banner-v2.svg" alt="Jerome Pincus — UX and design, software development and AI" width="100%" />
 
 ## About me
 
