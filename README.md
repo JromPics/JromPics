@@ -12,7 +12,7 @@ My interests span UX research and design, frontend development and generative AI
 
 | Project | Focus | Status |
 | :--- | :--- | :--- |
-| **[Next Stop: Hamburg](https://sf.hamburg.jrompics.de/)** | Interactive application website for Star Finanz · Vue.js, 3D storytelling and multilingual UI | Job application project |
+| **[Next Stop: Hamburg]** | Interactive application website for Star Finanz · Vue.js, 3D storytelling and multilingual UI | Job application project |
 | **Guesthouse website** | Website redesign and structured booking enquiry process · Vue.js | In development |
 | **Bachelor's thesis** | Generative AI in web development and AI-assisted development workflows | In progress |
 | **JROM Command Center** | Personal PowerShell workspace and workflow automation | Personal project |
