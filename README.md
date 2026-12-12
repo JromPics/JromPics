@@ -1,49 +1,63 @@
-﻿<img src="assets/banner-v2.svg" alt="Jerome Pincus" width="100%" />
+<img src="assets/banner-v2.svg" alt="Jerome Pincus - UX, Software Development and AI" width="100%" />
 
-# Hi, I'm Jerome Pincus.
+# Hi, I'm Jerome.
 
-**UX & Design Â· Software Development Â· Business Informatics Â· AI**
+**UX & Design | Software Development | Business Informatics | AI**
 
-Based in Berlin, with a focus on Hamburg.
+> Call me a low-budget developer who delivers high-budget results.
 
-I combine a background in visual design with software development and business informatics. I'm interested in building digital experiences that are intuitive, technically sound and visually engaging â€” from user interfaces to interactive 3D applications.
+I'm a Business Informatics student at HTW Berlin with a background in visual marketing and a passion for creating digital experiences with personality and heart.
 
-[Visit my portfolio â†—](https://about.jrompics.de)
+I love taking an idea and seeing how far I can take it. As a student, I don't always have the budget for expensive tools or subscriptions. That doesn't mean I have to give up on an idea. It means I have to find another way to make it work.
+
+**Based in Berlin | Open to professional opportunities in Hamburg | Expected graduation: April 2027**
 
 ---
 
 ## Selected projects
 
-### JROM Studio
-**Local AI-assisted 3D creation & animation software** Â· In development
-
-A local creative environment for designing stylized 3D characters, reusable assets and animations. The current focus is on a searchable asset library, persistent workspaces and iterative editing. The longer-term goal is prompt-driven scene creation and short animated films.
-
-`Python` Â· `JavaScript` Â· `Blender` Â· `Three.js` Â· `Ollama` Â· `GLB`
-
 ### JROM U95
-**Interactive 3D portfolio inspired by Berlin's subway** Â· In development
+**What if a job application could be an experience?** | In development
 
-An interactive portfolio that turns a journey through Berlin's U-Bahn into a personal story. It explores spatial interfaces, animated characters and playful ways to present skills and projects.
+Instead of simply sending a CV, I wanted to create something that people could actually explore. U95 takes visitors on an interactive journey through Berlin's U-Bahn, where my skills, experiences and projects become part of the world around them.
 
-`Vue.js` Â· `Three.js` Â· `GSAP` Â· `Vite`
+It's my way of making a job application more personal, creative and memorable.
 
-### JROM Hamburg
-**Interactive portfolio combining UX, design and software development**
+`Vue.js` | `Three.js` | `GSAP` | `Vite`
 
-A personal portfolio exploring my professional journey, creative background and interest in user-centred digital products through an interactive web experience.
+### JROM Hamburg - Next Stop Hamburg
+**Turning an idea into something personal.**
 
-`Vue.js` Â· `JavaScript` Â· `Three.js` Â· `Vite`
+I've been thinking about moving to Hamburg for quite some time. If the right professional opportunity comes along, I would definitely take that step.
 
-[Explore the portfolio â†—](https://about.jrompics.de)
+This thought became the inspiration for Next Stop Hamburg - a project that combines my personal ambitions with my passion for design, technology and creativity.
+
+I wanted to show how quickly I can take an idea, give it a visual identity and turn it into something interactive.
+
+For me, good digital experiences are not just about functionality. They should feel personal and be made with care.
+
+`Vue.js` | `JavaScript` | `Three.js` | `Vite`
+
+Public portfolio: hamburg.jrompics.de (coming soon)
+
+### JROM Studio
+**If the tools are too expensive, why not build my own?** | In development
+
+While developing U95, I realised how difficult it was to create and animate characters in a consistent visual style without relying on expensive subscriptions, credits or external services.
+
+That challenge became the starting point for JROM Studio: my own local, AI-assisted environment for creating 3D characters from references and prompts, editing reusable assets and developing animations.
+
+My immediate goal is to bring the characters I create here to life inside U95.
+
+`Python` | `JavaScript` | `Blender` | `Three.js` | `Ollama` | `GLB`
 
 ---
 
 ## Research & practical work
 
-I'm currently completing my B.Sc. in Business Informatics at HTW Berlin, with an expected graduation in April 2027. My bachelor's thesis explores generative AI in web development, focusing on Vibe Coding and the redesign of the GÃ¤ste-Etage Berlin website and its digital enquiry process.
+I'm currently completing my B.Sc. in Business Informatics at HTW Berlin. My bachelor's thesis explores generative AI in web development, focusing on Vibe Coding and the redesign of the G&auml;ste-Etage Berlin website and its digital enquiry process.
 
-My research interests include humanâ€“AI collaboration, development workflows, software quality and user experience.
+I'm particularly interested in how human-AI collaboration influences development workflows, software quality and user experience.
 
 ## Skills & tools
 
@@ -55,15 +69,8 @@ My research interests include humanâ€“AI collaboration, development workflo
 | Interactive 3D | Three.js, Blender, GSAP |
 | AI & development workflows | Generative AI, coding agents, Ollama, Git |
 
-## What I'm working on
-
-- Building a reusable, local 3D asset and animation workflow with JROM Studio.
-- Exploring interactive storytelling and spatial interfaces with JROM U95.
-- Investigating AI-assisted software development as part of my bachelor's thesis.
-
 ---
 
-The JROM project source repositories are currently private while development is ongoing. This profile serves as a public overview of my work.
+My JROM development repositories are currently private. This profile is a public overview of the ideas, experiments and projects I'm working on.
 
-**Jerome Pincus** Â· [Portfolio](https://about.jrompics.de) Â· [GitHub](https://github.com/JromPics)
-
+**Jerome Pincus** | [GitHub](https://github.com/JromPics)
