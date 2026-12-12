@@ -23,6 +23,14 @@ Instead of simply sending a CV, I wanted to create something that people could a
 
 It's my way of making a job application more personal, creative and memorable.
 
+<img src="assets/jrom-u95-ticket.gif" alt="U95 first-person ticket validation and approach to the subway door" width="100%" />
+
+*From validating the ticket to approaching the train.*
+
+<img src="assets/jrom-u95-career-map.gif" alt="Interactive U95 subway map with stations representing career milestones" width="100%" />
+
+*An interactive subway map that tells my professional story.*
+
 `Vue.js` | `Three.js` | `GSAP` | `Vite`
 
 ### JROM Hamburg - Next Stop Hamburg
