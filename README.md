@@ -49,6 +49,8 @@ That challenge became the starting point for JROM Studio: my own local, AI-assis
 
 My immediate goal is to bring the characters I create here to life inside U95.
 
+<img src="assets/jrom-studio-glasses.gif" alt="JROM character putting on and taking off his glasses in JROM Studio" width="100%" />
+
 `Python` | `JavaScript` | `Blender` | `Three.js` | `Ollama` | `GLB`
 
 ---
