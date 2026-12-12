@@ -44,6 +44,8 @@ I wanted to show how quickly I can take an idea, give it a visual identity and t
 
 For me, good digital experiences are not just about functionality. They should feel personal and be made with care.
 
+<img src="assets/jrom-hamburg-journey.gif" alt="Interactive journey from Berlin to Hamburg" width="100%" />
+
 `Vue.js` | `JavaScript` | `Three.js` | `Vite`
 
 Public portfolio: hamburg.jrompics.de (coming soon)
