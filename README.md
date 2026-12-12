@@ -33,22 +33,7 @@ It's my way of making a job application more personal, creative and memorable.
 
 `Vue.js` | `Three.js` | `GSAP` | `Vite`
 
-### JROM Hamburg - Next Stop Hamburg
-**Turning an idea into something personal.**
-
-I've been thinking about moving to Hamburg for quite some time. If the right professional opportunity comes along, I would definitely take that step.
-
-This thought became the inspiration for Next Stop Hamburg - a project that combines my personal ambitions with my passion for design, technology and creativity.
-
-I wanted to show how quickly I can take an idea, give it a visual identity and turn it into something interactive.
-
-For me, good digital experiences are not just about functionality. They should feel personal and be made with care.
-
-<img src="assets/jrom-hamburg-journey.gif" alt="Interactive journey from Berlin to Hamburg" width="100%" />
-
-`Vue.js` | `JavaScript` | `Three.js` | `Vite`
-
-Public portfolio: hamburg.jrompics.de (coming soon)
+---
 
 ### JROM Studio
 **If the tools are too expensive, why not build my own?** | In development
@@ -64,6 +49,27 @@ My immediate goal is to bring the characters I create here to life inside U95.
 <img src="assets/jrom-studio-editing.gif" alt="Character customization in JROM Studio" width="100%" />
 
 `Python` | `JavaScript` | `Blender` | `Three.js` | `Ollama` | `GLB`
+
+---
+
+### JROM Hamburg - Next Stop Hamburg
+**Turning an idea into something personal.**
+
+I've been thinking about moving to Hamburg for quite some time. If the right professional opportunity comes along, I would definitely take that step.
+
+This thought became the inspiration for Next Stop Hamburg - a project that combines my personal ambitions with my passion for design, technology and creativity.
+
+I wanted to show how quickly I can take an idea, give it a visual identity and turn it into something interactive.
+
+For me, good digital experiences are not just about functionality. They should feel personal and be made with care.
+
+**One website, four seasons.** The visual identity changes with the seasons: accent colours, the logo and the 3D environment adapt to spring, summer, autumn and winter.
+
+<img src="assets/jrom-hamburg-journey.gif" alt="JROM Hamburg portfolio through spring, summer, autumn and winter" width="100%" />
+
+`Vue.js` | `JavaScript` | `Three.js` | `Vite`
+
+Public portfolio: hamburg.jrompics.de (coming soon)
 
 ---
 
