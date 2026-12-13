@@ -36,7 +36,9 @@ These are informal development experiments, not controlled benchmarks. The proje
 
 ### JROM's Panier
 
-<img src="assets/jrom-panier-preview.gif" alt="Mon Panier App Preview" width="320" />
+<table>
+  <tr>
+    <td width="58%" valign="top">
 
 **A practical application that also helps me learn French.**
 
@@ -46,10 +48,18 @@ The project explores how conversational AI-assisted development can turn everyda
 
 The app follows a local-first approach, with no account required and JSON export/import for user-controlled backups.
 
-`Vue 3` · `JavaScript` · `Vite` · `PWA` · `Cloudflare Pages`
+`Vue 3` `JavaScript` `Vite` `PWA` `Cloudflare Pages`
 
 [Open the app](https://panier.jrompics.de) · [Source code & documentation](https://github.com/JromPics/jroms-panier)
 
+</td>
+    <td width="42%" align="center" valign="top">
+
+<img src="assets/jrom-panier-preview.gif" alt="JROM's Panier preview" width="260" />
+
+</td>
+  </tr>
+</table>
 ---
 
 ### JROM Hamburg — Next Stop Hamburg
