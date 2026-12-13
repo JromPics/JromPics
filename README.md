@@ -101,32 +101,23 @@ Compared with a conventional website, this project introduces additional challen
 ### JROM's Panier — mon panier.
 
 <table>
-  <tr>
-    <td width="58%" valign="top">
-
-**A practical application that also helps me learn French.**
-
-I wanted a grocery app that I could actually use in the supermarket, while naturally expanding my French vocabulary. The result is a mobile-first shopping and recipe app with three bilingual modes: French/German, German/French and English/German.
-
-The project explores how conversational AI-assisted development can turn everyday requirements into working software.
-
-The main challenge is getting the logic right: portions, shopping quantities, realistic retail packaging, prices and budgets. I also iterate on the interface based on my own mobile usage.
-
-The app follows a local-first approach, with no account required and JSON export/import for user-controlled backups.
-
-`Vue 3` · `JavaScript` · `Vite` · `PWA` · `Cloudflare Pages`
-
-<a href="https://panier.jrompics.de" target="_blank" rel="noopener noreferrer"><strong>Open the app ↗</strong></a>
-
-<a href="https://github.com/JromPics/jroms-panier" target="_blank" rel="noopener noreferrer">Source code & documentation ↗</a>
-
-    </td>
-    <td width="42%" align="center" valign="top">
-      <a href="https://panier.jrompics.de" target="_blank" rel="noopener noreferrer">
-        <img src="assets/jrom-panier-preview.gif" alt="Mon Panier — Shopping and recipes" width="260" />
-      </a>
-    </td>
-  </tr>
+<tr>
+<td width="65%" valign="top">
+<p><strong>A practical application that also helps me learn French.</strong></p>
+<p>I wanted a grocery app that I could actually use in the supermarket, while naturally expanding my French vocabulary. The result is a mobile-first shopping and recipe app with three bilingual modes: French/German, German/French and English/German.</p>
+<p>The project explores how conversational AI-assisted development can turn everyday requirements into working software.</p>
+<p>The main challenge is getting the logic right: portions, shopping quantities, realistic retail packaging, prices and budgets. I also iterate on the interface based on my own mobile usage.</p>
+<p>The app follows a local-first approach, with no account required and JSON export/import for user-controlled backups.</p>
+<p><code>Vue 3</code> · <code>JavaScript</code> · <code>Vite</code> · <code>PWA</code> · <code>Cloudflare Pages</code></p>
+<p><a href="https://panier.jrompics.de"><strong>Open the app ↗</strong></a></p>
+<p><a href="https://github.com/JromPics/jroms-panier">Source code &amp; documentation ↗</a></p>
+</td>
+<td width="35%" align="center" valign="middle">
+<a href="https://panier.jrompics.de">
+<img src="assets/jrom-panier-preview.gif" alt="Mon Panier" width="260" />
+</a>
+</td>
+</tr>
 </table>
 
 ---
