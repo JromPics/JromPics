@@ -55,7 +55,11 @@ These are informal development experiments, not controlled benchmarks. The proje
 
 ### JROM Interactive CV
 
-[![JROM Interactive CV](assets/jrom-cv-preview.gif)](https://cv.jrompics.de)
+<p align="center">
+  <a href="https://cv.jrompics.de">
+    <img src="assets/jrom-cv-preview.gif" alt="JROM Interactive CV" width="80%" />
+  </a>
+</p>
 
 
 **Can a digital character make a CV feel like a personal interaction?**
