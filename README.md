@@ -36,6 +36,8 @@ These are informal development experiments, not controlled benchmarks. The proje
 
 ### JROM's Panier
 
+<img src="assets/jrom-panier-preview.gif" alt="Mon Panier App Preview" width="320" />
+
 **A practical application that also helps me learn French.**
 
 I wanted a grocery app that I could actually use in the supermarket, while naturally expanding my French vocabulary. The result is a mobile-first shopping and recipe app with three bilingual modes: French/German, German/French and English/German.
