@@ -70,6 +70,8 @@ The project explores a workflow that combines frontend development, generative A
 
 ### JROM Interactive CV
 
+<a href="https://cv.jrompics.de" target="_blank" rel="noopener noreferrer"><img src="assets/jrom-cv-preview.gif" alt="JROM Interactive CV and Kompetenzbox" width="100%" /></a>
+
 **Can a digital character make a CV feel like a personal interaction?**
 
 This prototype combines AI-generated character images, short videos and a responsive interface. Instead of simply displaying a résumé, the experience invites visitors to explore my professional background, competencies and projects through interactive choices.
